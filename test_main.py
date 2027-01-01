@@ -469,7 +469,7 @@ PORTFOLIO_DATA = {
 }
 
 CONTACTO = {
-    'email': 'dsantibanezo@utem.cl',
+    'email': '123diego721@gmail.com',
     'linkedin': 'https://www.linkedin.com/in/diego-santibanez-oyarce/',
     'github': 'https://github.com/daso42',
     'telefono': '+56 9 8434 1477'
