@@ -124,17 +124,7 @@ const PORTFOLIO = {
     }
   ],
 
-  proyectos: [
-    {
-      titulo:       "Dashboard de Avance de Proyecto",
-      categoria:    "DASHBOARD INTERACTIVO",
-      fecha:        "2025",
-      destacado:    true,
-      descripcion:  "Dashboard interactivo desarrollado con Streamlit para visualizar el avance y estado de los datos utilizados en el proyecto. Integra multiples fuentes de informacion y permite explorar el progreso en tiempo real a traves de visualizaciones dinamicas construidas con Plotly y DuckDB, incluyendo representaciones geograficas con Folium.",
-      tecnologias:  ["Python", "Streamlit", "Pandas", "Plotly", "DuckDB", "Folium"],
-      link:         "https://dashboarddatalake-fiut-utem.streamlit.app/"
-    }
-  ],
+  proyectos: [],
 
   habilidades: {
     tecnicas: ["Python", "SQL", "TensorFlow", "scikit-learn", "XGBoost", "Pandas", "NumPy", "Plotly", "Streamlit", "Web Scraping", "PostgreSQL", "DuckDB", "MariaDB", "SpaCy", "NLTK", "Ollama", "Claude API", "Gemini API", "n8n", "Docker", "Git/GitHub"],

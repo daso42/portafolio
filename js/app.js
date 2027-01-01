@@ -35,7 +35,7 @@ const SECCIONES = [
   { id: 'habilidades', label: 'Habilidades' },
   { id: 'educacion',   label: 'Educacion' },
   { id: 'contacto',    label: 'Contacto' },
-];
+].filter(s => s.id !== 'proyectos' || PORTFOLIO.proyectos.length);
 
 function renderNav() {
   const nav = document.getElementById('nav-bar');
@@ -113,10 +113,10 @@ function renderInicio() {
             <span class="stat-num">${numExp}</span>
             <span class="stat-label">Experiencias laborales</span>
           </div>
-          <div class="stat-cell">
+          ${numProj ? `<div class="stat-cell">
             <span class="stat-num">${numProj}</span>
             <span class="stat-label">Proyectos</span>
-          </div>
+          </div>` : ''}
           <div class="stat-cell">
             <span class="stat-num">${numCert}</span>
             <span class="stat-label">Certificaciones</span>
